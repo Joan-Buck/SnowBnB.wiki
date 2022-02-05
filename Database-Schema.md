@@ -46,18 +46,14 @@
 | spotId        | integer   |  not null, foreignKey    |
 | name        | string (255)   |   not null   |
 | snowLevel        | string (100)   |   not null   |
+| downhillSkiing        | boolean  |   not null   |
+| nordicSkiing        | boolean  |   not null   |
+| snowboarding        | boolean  |   not null   |
+| apresSki        | boolean  |   not null   |
+| snowShoeing        | boolean  |   not null   |
 | resortURL        | string (255)   |      |
 | created_at      | timestamp  | not null              |
-| updated_at      | timestamp  | not null              |
-
-## Activities
-| column          | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | not null, primary key, increment |
-| resortId        | integer   |  not null, foreignKey    |
-| type        | string (255)   |   not null   |
-| created_at      | timestamp  | not null              |
-| updated_at      | timestamp  | not null              |
+| updated_at      | timestamp  | not null              |              |
 
 ## Bookings
 | column          | data type | details               |
