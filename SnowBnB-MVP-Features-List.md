@@ -1,4 +1,4 @@
-## MVP Feature List
+## MVP Features
 
 ### 1. New account creation, log in, log out, demo-user login
 * Users can sign up, login, and log out.
