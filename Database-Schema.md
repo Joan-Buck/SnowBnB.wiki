@@ -46,6 +46,7 @@
 | spotId        | integer   |  not null, foreignKey    |
 | name        | string (255)   |   not null   |
 | snowLevel        | string (100)   |   not null   |
+| resortURL        | string (255)   |      |
 | created_at      | timestamp  | not null              |
 | updated_at      | timestamp  | not null              |
 
@@ -78,14 +79,3 @@
 | url           | text   | not null      |
 | created_at      | timestamp  | not null              |
 | updated_at      | timestamp  | not null              |
-
-* `userId` references `Users` table
-* `movieId` references `Movies` table
-
-## Genres
-| column          | data type | details               |
-|-----------------|-----------|-----------------------|
-| id              | integer   | not null, primary key |
-| name           | string    | not null, unique      |
-| created_at      | datetime  | not null              |
-| updated_at      | datetime  | not null              |
