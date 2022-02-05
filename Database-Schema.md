@@ -1,0 +1,1 @@
+[link text](/Users/joanbuck/Desktop/SnowBnB.png)
