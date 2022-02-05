@@ -39,3 +39,5 @@
 
 ### 4. Google Maps on Search
 * Locations are pinpointed on Google Maps in site for users to see exact location
+
+### 5. AWS
