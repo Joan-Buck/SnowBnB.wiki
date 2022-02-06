@@ -24,6 +24,8 @@
 | bedrooms | integer    | not null |
 | bathrooms | integer    | not null |
 | guests | integer    | not null |
+| latitude | decimal    | not null |
+| longitude | decimal    | not null |
 | created_at      | timestamp  | not null              |
 | updated_at      | timestamp  | not null              |
 
@@ -43,7 +45,8 @@
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key, increment |
-| spotId        | integer   |  not null, foreignKey    |
+| latitude | decimal    | not null |
+| longitude | decimal    | not null |
 | name        | string (255)   |   not null   |
 | snowLevel        | string (100)   |   not null   |
 | downhillSkiing        | boolean  |   not null   |
@@ -67,11 +70,20 @@
 | updated_at      | timestamp  | not null              |
 
 
-## Images
+## spotImages
 | column          | data type | details               |
 |-----------------|-----------|-----------------------|
 | id              | integer   | not null, primary key |
 | spotId           | integer   | not null, foreignkey      |
+| url           | text   | not null      |
+| created_at      | timestamp  | not null              |
+| updated_at      | timestamp  | not null              |
+
+## resortImages
+| column          | data type | details               |
+|-----------------|-----------|-----------------------|
+| id              | integer   | not null, primary key |
+| resortId           | integer   | not null, foreignkey      |
 | url           | text   | not null      |
 | created_at      | timestamp  | not null              |
 | updated_at      | timestamp  | not null              |
