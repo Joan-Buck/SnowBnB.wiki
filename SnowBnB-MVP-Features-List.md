@@ -4,7 +4,7 @@
 * Users can sign up, login, and log out.
 * Users can login as a demo user to try the site's functionality.
 * Certain features are restricted without user authorization.
-* Logged in users are directed to their profile page which displays spots. (think about this....)
+* Logged in users are directed to home page (possible future feature to have home page)
 
 ### 2. Hosting on Heroku 
 
