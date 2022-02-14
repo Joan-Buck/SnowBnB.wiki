@@ -19,25 +19,26 @@
 * Logged in users can edit their own review for other rental spots.
 * Logged in users can delete their own review of a rental spot.
 
-### 5. Bookings - future feature
+
+## Future Features
+### 1. Bookings
 * Logged in users can create bookings for a rental spot.
 * Logged in users can view the bookings for their own rental spot.
 * Logged in users can view their own bookings for other rentals.
 * Logged in users can delete their own bookings for other rentals.
 
-## Bonus Features
-### 1. Spots Search
+### 2. Spots Search
 * All users can search for spots by location.
 
-### 2. Messaging
+### 3. Messaging
 * Logged in users can send messages to a host or a guest.
 * Logged in users can see all their message exchanges.
 
-### 3. User/Host Profiles
+### 4. User/Host Profiles
 * Logged in users can sign up as a host or a guest to have different functionality.
 * Only logged in host users can create spots to rent.
 
-### 4. Google Maps on Search
+### 5. Google Maps on Search
 * Locations are pinpointed on Google Maps in site for users to see exact location.
 
-### 5. AWS
+### 6. AWS
